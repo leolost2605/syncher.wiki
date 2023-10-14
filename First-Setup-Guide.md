@@ -1,6 +1,6 @@
 # Prerequisites
 
-It is recommended to have a remote file storage, i.e. a cloud storage. For example a DropBox or GMX account offer 1 GB on their free plans which is more than enough for what Syncher needs (approximately 1MB). Alternatively you can choose any file location to sync with but synchronization between devices will only work if these devices have regular access to the same location.
+It is recommended to have a remote file storage, i.e. a cloud storage. For example DropBox and GMX both offer 2 GB on their free plans which is more than enough for what Syncher needs (approximately 1 MB). Alternatively you can choose any file location to sync with but synchronization between devices will only work if these devices have regular access to the same location.
 
 # Setup your remote file storage on your machine
 
