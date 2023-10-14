@@ -4,7 +4,7 @@ It is recommended to have a remote file storage, i.e. a cloud storage. For examp
 
 # Setup your remote file storage on your machine
 
-Depending on what you use there are lots of different ways to set up the remote file storage on your machine. If you use [DropBox](https://flathub.org/apps/com.dropbox.Client) or [Mega](https://flathub.org/apps/nz.mega.MEGAsync) for example you can simply download their apps from Flathub and follow the configuration there to setup the cloud storage. For WebDav (e.g. GMX) or similar most modern File managers will allow you to connect to them using your credentials. However it is also recommended to setup a systemd automount so that you don't have to connect it again every time you restart your device.
+Depending on what you use there are lots of different ways to set up the remote file storage on your machine. If you use [DropBox](https://flathub.org/apps/com.dropbox.Client) or [Mega](https://flathub.org/apps/nz.mega.MEGAsync) for example you can simply download their apps from Flathub and follow the configuration there to setup the cloud storage. For WebDav (e.g. GMX) or similar most modern File managers will allow you to connect to them using your credentials. However it is also recommended to setup a systemd automount so that you don't have to manually connect again every time you restart your device.
 
 # First Setup
 
